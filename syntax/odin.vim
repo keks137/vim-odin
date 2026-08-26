@@ -79,6 +79,7 @@ syntax region odinFeature matchgroup=odinMacro start="#+\<\w\+\>" end="$" onelin
 
 syntax match odinTemplate "$\<\w\+\>"
 
+syntax region odinShebangComment start=/#!/ end=/$/  contains=@Spell,odinTodo
 syntax region odinLineComment start=/\/\// end=/$/  contains=@Spell,odinTodo
 syntax region odinBlockComment start=/\/\*/ end=/\*\// contains=@Spell,odinTodo,odinBlockComment
 syn sync ccomment odinBlockComment
@@ -96,6 +97,7 @@ highlight def link odinProcedure Function
 
 highlight def link odinMacro PreProc
 
+highlight def link odinShebangComment Comment
 highlight def link odinLineComment Comment
 highlight def link odinBlockComment Comment
 
